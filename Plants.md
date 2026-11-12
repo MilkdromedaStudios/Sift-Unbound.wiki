@@ -55,7 +55,7 @@ The teal vegetation that grows on the Sift's red ground in Dungeons II. Blubs lo
 | Drops | Teal Sprouts (needs shears or Silk Touch) |
 | Tags | `#minecraft:replaceable_by_trees`, `#minecraft:replaceable` |
 
-**Used to make**: Cyan Dye
+**Used to make**: Cyan Dye, Sifter Boots, Sifter Hood, Sifter Leggings, Sifter Robe
 
 ### Lullaby Bloom
 

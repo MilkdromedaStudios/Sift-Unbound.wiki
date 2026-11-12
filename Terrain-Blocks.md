@@ -106,7 +106,7 @@ Layered, bone-like plates - the remains of giant husks that dot the Husklands. P
 | Drops | Husk Shell |
 | Tags | `#minecraft:blocks_motion_no_leaves`, `#minecraft:mineable/pickaxe`, `#minecraft:overworld_carver_replaceables` |
 
-**Used to make**: Bone Meal
+**Used to make**: Bone Meal, Humbler Antenna, Humbler Carapace, Humbler Greaves, Humbler Tarsi
 
 ### Soul Shard Ore
 
